@@ -37,6 +37,6 @@ This project is open-source and available under the respective open-source licen
 ---
 *ArezOS — Arch Linux made simple.*
 
-*The release is scheduled for December 2, 2026.*
+*The release is scheduled for q4 2027 - q2 2028.*
 
 (logo; jelly-21354 and kvif) (name and packages;kivf)
